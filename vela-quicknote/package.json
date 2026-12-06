@@ -1,0 +1,13 @@
+{
+  "name": "vela-quicknote",
+  "version": "1.0.0",
+  "description": "QuickNote reader for Xiaomi Smart Band 10 (VelaOS)",
+  "scripts": {
+    "build": "aiot build",
+    "release": "aiot release",
+    "start": "aiot start"
+  },
+  "devDependencies": {
+    "aiot-toolkit": "^2.0.5"
+  }
+}

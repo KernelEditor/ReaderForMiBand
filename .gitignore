@@ -1,0 +1,16 @@
+# Node / Vela Quick App build artifacts
+node_modules/
+vela-quicknote/build/
+vela-quicknote/dist/
+vela-quicknote/sign/
+.temp_*/
+
+# Rust / AstroBox Wasm plugin build artifacts
+astrobox-quicknote-plugin/target/
+astrobox-quicknote-plugin/dist/
+*.cwasm
+
+# OS & logs
+.DS_Store
+Thumbs.db
+*.log

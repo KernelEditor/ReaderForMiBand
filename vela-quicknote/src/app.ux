@@ -1,0 +1,10 @@
+<script>
+export default {
+  onCreate() {
+    console.info('[QuickNote] App created')
+  },
+  onDestroy() {
+    console.info('[QuickNote] App destroyed')
+  }
+}
+</script>
